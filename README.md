@@ -1,7 +1,22 @@
-# About me
+# Hi, I'm Maithili 👋
 
-- 🔭 I’m currently working on boosting my provile and developing skills
-- 🌱 I’m currently learning how to use and work on Git Hub
-- 💬 Ask me about books, or anything, if I don't have the answer, I will find one. (Because you asked about it, now I am thinking about it and I won't find peace till I know more about it!)
-- ⚡ Fun fact: I love reading!
+Senior QA Analyst and Business Analyst with 5+ years delivering
+quality on large-scale enterprise systems within Agile teams.
+I bridge the gap between business requirements and technical
+delivery — from JAD facilitation and prototyping to test strategy
+and production release.
 
+Currently based in Vancouver, BC and exploring opportunities
+in SaaS product environments.
+
+### 🔧 Tools & Skills
+- QA: SIT, Test Strategy, Defect Management, Azure DevOps
+- BA: Requirements, JAD Facilitation, Axure RP, Figma
+- Methods: Agile, Scrum
+
+### 📚 Currently Learning
+Git & GitHub | API Testing (Postman) | SaaS Product Delivery
+
+### 📫 Let's connect
+LinkedIn: linkedin.com/in/maithilighogre
+Email: maithilighogre@gmail.com
